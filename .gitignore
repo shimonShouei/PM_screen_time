@@ -1,0 +1,7 @@
+cookies.txt
+data/
+results/
+diag/
+job-*.out
+__pycache__/
+*.pyc
